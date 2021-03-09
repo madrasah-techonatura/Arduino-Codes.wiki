@@ -1,1 +1,0 @@
-explanation about digital pins
